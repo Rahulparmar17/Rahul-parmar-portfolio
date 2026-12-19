@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rahul Parmar – Portfolio</title>
+<meta name="claude:search" content="Dark neon portfolio of Rahul Parmar, a WordPress developer from Indore with logistics experience. Glowing mint headings on a deep navy background, with a profile, projects, experience, skills and contact card.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+<style>
+:root{
+  color-scheme:dark;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#07062a; --bg2:#0d0a3a; --glow:#d4fff0; --mint:#b8f5df; --text:#c9d6ea; --line:rgba(184,245,223,.35);
+  --glass:rgba(255,255,255,.04); --purple:#2b1f7a;
+  --font:'Montserrat',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:16px;line-height:1.7;
+  background-image:radial-gradient(circle at 85% 0%,rgba(80,50,200,.35),transparent 40%),radial-gradient(circle at 0% 60%,rgba(40,30,140,.25),transparent 45%);
+  background-attachment:fixed}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.glow{color:var(--glow);font-weight:700;letter-spacing:-.01em;line-height:1.05;margin:0;
+  text-shadow:0 0 6px rgba(160,255,220,.9),0 0 22px rgba(120,255,210,.55),0 0 48px rgba(100,240,200,.35)}
+h3{color:var(--mint);margin:0 0 6px;font-size:20px;font-weight:700}
+
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:22px 0}
+nav b{color:var(--mint);font-size:18px}
+nav ul{list-style:none;display:flex;gap:22px;margin:0;padding:0;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;font-size:15px}
+nav a:hover{color:var(--glow)}
+
+/* cover */
+.cover{min-height:78vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:40px 0}
+.cover-inner{position:relative;display:inline-block;padding-right:60px}
+.pill{display:inline-flex;align-items:center;gap:14px;border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 20px;color:var(--mint);font-weight:700;margin-bottom:12px}
+.dot{width:34px;height:34px;border-radius:50%;background:var(--mint);color:var(--bg);display:grid;place-items:center;font-size:18px;font-weight:700;text-decoration:none}
+.cover h1{font-size:clamp(56px,13vw,128px)}
+.ring{position:absolute;right:-70px;bottom:-60px;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle,rgba(110,80,230,.55),transparent 70%)}
+.ring svg{width:100%;height:100%;animation:spin 30s linear infinite}
+.ring text{fill:var(--mint);font-size:13px;letter-spacing:3px;font-weight:500}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sub{max-width:44ch;margin:28px auto 0;color:var(--text)}
+
+section{padding:80px 0}
+section>.wrap>h2{font-size:clamp(40px,7vw,76px);margin-bottom:36px}
+
+/* profile */
+.profile{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.profile .copy{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start}
+.profile h3{font-size:20px;max-width:9ch}
+.profile p{margin:0;max-width:34ch}
+.frame{border:1px solid var(--line);border-radius:28px;padding:28px;background:var(--glass)}
+.photo{aspect-ratio:4/3;border-radius:18px;display:grid;place-items:center;background:linear-gradient(135deg,#1b1470,#0f0c4a 60%,#2b1f7a)}
+.photo span{font-size:96px;font-weight:800}
+
+/* cards */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{border:1px solid var(--line);border-radius:24px;padding:28px;background:var(--glass)}
+.card p{margin:0 0 12px}
+.card ul{margin:0 0 14px;padding-left:20px}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:0 14px;font-size:14px;color:var(--mint);margin-bottom:12px}
+.card a.go{color:var(--mint);font-weight:600}
+
+.exp{display:grid;gap:20px}
+.job{border:1px solid var(--line);border-radius:24px;padding:24px 28px;background:var(--glass);display:grid;grid-template-columns:220px 1fr;gap:12px 28px}
+.job .when{color:var(--mint);font-weight:500;font-size:15px}
+.job h3{margin:0}
+.job p{margin:4px 0 0}
+
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px}
+.skills .card{padding:24px}
+.skills span{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:0 14px;margin:0 6px 8px 0;font-size:14px}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.contact h2{font-size:clamp(40px,7vw,76px);margin-bottom:28px}
+.contact .lead h3{font-size:22px}
+.card.c{max-width:420px;margin-top:20px}
+.card.c h3{margin-bottom:18px}
+.row{display:flex;align-items:center;gap:16px;margin-bottom:16px;text-decoration:none;word-break:break-word}
+.row i{flex:none;width:36px;height:36px;border-radius:50%;background:var(--mint);color:var(--bg);display:grid;place-items:center;font-style:normal;font-weight:700;font-size:15px}
+.row:hover span{color:var(--glow)}
+.up{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));width:42px;height:42px;border-radius:50%;background:var(--mint);color:var(--bg);display:grid;place-items:center;text-decoration:none;font-weight:700;font-size:20px}
+footer{padding:28px 0 40px;text-align:center;font-size:14px;color:var(--text)}
+
+.intro{max-width:70ch;margin:0 0 36px;font-size:17px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.svc .card h3{font-size:21px;margin-bottom:10px}
+.steps{counter-reset:s;display:grid;gap:20px}
+.step{display:grid;grid-template-columns:56px 1fr;gap:20px;border:1px solid var(--line);border-radius:24px;padding:24px 28px;background:var(--glass)}
+.step::before{counter-increment:s;content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--mint);color:var(--bg);display:grid;place-items:center;font-weight:800;font-size:18px}
+.step h3{margin-bottom:4px}
+.step p{margin:0;max-width:64ch}
+.why{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+@media (max-width:860px){.svc,.why{grid-template-columns:1fr}.step{grid-template-columns:1fr}}
+@media (max-width:860px){
+  .profile,.grid2,.contact{grid-template-columns:1fr}
+  .profile .copy{grid-template-columns:1fr}
+  .profile h3{max-width:none}
+  .job{grid-template-columns:1fr}
+  .cover-inner{padding-right:0}
+  .ring{position:relative;right:auto;bottom:auto;margin:24px auto 0;width:140px;height:140px}
+}
+@media (prefers-reduced-motion:reduce){.ring svg{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<div class="wrap">
+  <nav>
+    <b>Rahul Parmar</b>
+    <ul>
+      <li><a href="#profile">Profile</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="cover">
+    <div>
+      <div class="cover-inner">
+        <div class="pill">WordPress Developer <a class="dot" href="#profile" aria-label="Go to profile">↗</a></div>
+        <h1 class="glow">Portfolio</h1>
+        <div class="ring" aria-hidden="true">
+          <svg viewBox="0 0 170 170"><defs><path id="c" d="M85,85 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs><text><textPath href="#c">By Rahul Parmar · Indore · By Rahul Parmar ·</textPath></text></svg>
+        </div>
+      </div>
+      <p class="sub">Websites that load fast and look good on every screen.</p>
+    </div>
+  </header>
+</div>
+
+<section id="profile">
+  <div class="wrap">
+    <h2 class="glow">Personal Profile</h2>
+    <div class="profile">
+      <div class="copy">
+        <h3>Hi, I am Rahul Parmar</h3>
+        <p>I’m a WordPress developer from Indore. I build business websites with Elementor and custom themes, and I care about speed, SEO and mobile experience. I also worked in logistics at Delhivery, managing parcels and shipments, so I’m used to deadlines and coordination. I’m always learning and want every project to be useful for the client.</p>
+        <p>I started in 2023 as a web designer, learning WordPress from scratch while also picking up SEO, Facebook Ads and Sales Navigator. Since then I’ve worked with three companies in Indore, built sites for real clients, and then moved into logistics operations to understand how a large delivery network runs day to day. Now I’m bringing both sides together: technical skill to build the site, and an operations mindset to deliver it on time.</p>
+      </div>
+      <div class="frame"><div class="photo" role="img" aria-label="Photo placeholder"><span class="glow">RP</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2 class="glow">What I Do</h2>
+    <p class="intro">Whether you are starting a new business or your current website feels slow and outdated, I can help you get a site that looks professional, loads quickly and is easy for customers to use. Here is what I offer.</p>
+    <div class="svc">
+      <div class="card"><h3>WordPress websites</h3><p>Business websites built with WordPress and Elementor, or with a custom theme when you need something specific. Every page is designed to be clear, simple and easy to update later.</p></div>
+      <div class="card"><h3>Speed and SEO</h3><p>I optimize loading speed, page structure, titles and descriptions so your website is easier to find on search engines and doesn’t make visitors wait.</p></div>
+      <div class="card"><h3>Mobile-friendly design</h3><p>Most visitors will open your site on a phone. I make sure the layout, text and buttons work well on mobile, tablet and desktop.</p></div>
+      <div class="card"><h3>Custom features</h3><p>Need something beyond a normal page, like an interactive quiz with scoring and secure login? I have built that for a client and can build similar features for you.</p></div>
+      <div class="card"><h3>Social media graphics</h3><p>Posters and social media posts designed in Canva Pro, so your website and your social pages look like they belong to the same brand.</p></div>
+      <div class="card"><h3>Online store setup</h3><p>I have worked with Shopify and WordPress, and can help set up a simple online presence to show your products and reach more customers.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2 class="glow">My Work</h2>
+    <div class="grid2">
+      <article class="card">
+        <span class="chip">Live site</span>
+        <h3>Tracknovate</h3>
+        <p>Business website built at Ozonesoft Solutions with WordPress and Elementor.</p>
+        <ul>
+          <li>Clear layout that explains the company’s services</li>
+          <li>Better speed and SEO-friendly structure</li>
+          <li>Fully responsive on phone, tablet and desktop</li>
+        </ul>
+        <a class="go" href="https://tracknovate.com" target="_blank" rel="noopener">Visit tracknovate.com ↗</a>
+      </article>
+      <article class="card">
+        <span class="chip">Client project</span>
+        <h3>Quiz platform for Patrick</h3>
+        <p>An interactive quiz website built in WordPress.</p>
+        <ul>
+          <li>Real-time scoring</li>
+          <li>Secure user access</li>
+          <li>Quiz categories the client can customize</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2 class="glow">Experience</h2>
+    <div class="exp">
+      <div class="job"><div class="when">May 2026 – Nov 2026</div><div><h3>Logistics Operations Executive</h3><div>Paras Logistics (Delhivery), Indore</div><p>Managed parcel manifesting and shipment processing. Coordinated deliveries and monitored shipments for timely dispatch.</p></div></div>
+      <div class="job"><div class="when">Dec 2025 – Apr 2026</div><div><h3>WordPress Developer</h3><div>TECAI Software, Indore</div><p>Designed and developed business websites using WordPress and Elementor.</p></div></div>
+      <div class="job"><div class="when">Jul 2025 – Dec 2025</div><div><h3>WordPress Developer</h3><div>Ozonesoft Solutions, Indore</div><p>Built and maintained responsive sites with Elementor and custom themes. Improved speed, SEO and mobile experience.</p></div></div>
+      <div class="job"><div class="when">Aug 2023 – Jan 2024</div><div><h3>Web Designer</h3><div>Bytebudz Technology, Vijay Nagar, Indore</div><p>Learned WordPress from scratch. Picked up SEO, Facebook Ads and Sales Navigator.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2 class="glow">Skills</h2>
+    <div class="skills">
+      <div class="card"><h3>Development</h3><span>WordPress</span><span>Elementor</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>C / C++</span></div>
+      <div class="card"><h3>Platforms</h3><span>Vercel</span><span>WordPress</span><span>Shopify</span></div>
+      <div class="card"><h3>Design and marketing</h3><span>Canva Pro</span><span>Posters</span><span>Social media</span><span>SEO</span></div>
+      <div class="card"><h3>Logistics</h3><span>Parcel manifesting</span><span>Shipment processing</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <h2 class="glow">How I Work</h2>
+    <p class="intro">A good website starts with understanding the business. This is the simple process I follow on a project.</p>
+    <div class="steps">
+      <div class="step"><div><h3>Understand your business</h3><p>We talk about what you sell, who your customers are and what you want visitors to do on the site, like call you, fill a form or buy something.</p></div></div>
+      <div class="step"><div><h3>Plan and design</h3><p>I plan the pages and the layout first, so the site is easy to move through and the important information is easy to find.</p></div></div>
+      <div class="step"><div><h3>Build in WordPress</h3><p>I build the site with WordPress and Elementor, keeping it fast, clean and responsive on every screen size.</p></div></div>
+      <div class="step"><div><h3>Optimize and test</h3><p>Before the site goes live I check speed, SEO basics and how it looks on mobile, and fix whatever needs fixing.</p></div></div>
+      <div class="step"><div><h3>Launch and support</h3><p>I help get the site live and stay available for small updates, so you are not left alone after delivery.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <h2 class="glow">Why Work With Me</h2>
+    <div class="why">
+      <div class="card"><h3>Real project experience</h3><p>I have built business websites at Ozonesoft Solutions and TECAI Software, and a client project for Patrick. Tracknovate is live today, so you can open it and see the result yourself.</p></div>
+      <div class="card"><h3>I understand deadlines</h3><p>Working in logistics at Delhivery taught me how to coordinate tasks, track progress and make sure things are delivered on time.</p></div>
+      <div class="card"><h3>Technical and business sense</h3><p>I studied Computer Science Engineering and also have marketing knowledge, so I think about how a site helps you get customers, not only how it looks.</p></div>
+      <div class="card"><h3>Always learning</h3><p>I learned WordPress from scratch and keep adding new skills. If a project needs something new, I’m happy to learn it and do it properly.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2 class="glow">Education and Beyond Work</h2>
+    <div class="grid2">
+      <div class="card"><span class="chip">2025</span><h3>Computer Science Engineering</h3><p>Sushila Devi Bansal College. Here I learned programming in C and C++, along with the web basics of HTML, CSS and JavaScript that I use in my work today.</p><span class="chip">2021</span><h3>Higher Secondary</h3><p>Shri Guru Ramchandra Jha Public School, MP Board.</p></div>
+      <div class="card"><h3>Family garment business</h3><p>On my own initiative I set up and managed the social media pages for my family’s garment business. This increased customer engagement and made the brand more visible, and it was my first real lesson in online marketing.</p><h3>Bansal Coordinator</h3><p>At Sushila Devi Bansal College of Technology I represented the college and coordinated activities, which built my leadership, teamwork and organizing skills.</p></div>
+    </div>
+    <p class="intro" style="margin-top:36px">Outside work I enjoy solving Rubik’s cubes, which keeps my problem-solving sharp, playing cricket for fitness and teamwork, and visiting religious places for peace and a connection with culture.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2 class="glow">Get in Touch</h2>
+      <p>Computer Science Engineering graduate, Sushila Devi Bansal College (2025).</p>
+    </div>
+    <div class="lead">
+      <h3>Let’s Build Something Together</h3>
+      <p>Have a business that needs a website, or a project to talk about? Send me a message and I’ll get back to you with how I’d build it.</p>
+      <div class="card c">
+        <h3>Contact Me</h3>
+        <a class="row" href="tel:+919111699559"><i>☎</i><span>+91 91116 99559</span></a>
+        <a class="row" href="https://tracknovate.com" target="_blank" rel="noopener"><i>◎</i><span>tracknovate.com (my live project)</span></a>
+        <a class="row" href="mailto:parmarrahul172004@gmail.com"><i>✉</i><span>parmarrahul172004@gmail.com</span></a>
+        <div class="row"><i>⌖</i><span>Indore, Madhya Pradesh</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Rahul Parmar</footer>
+<a class="up" href="#top" aria-label="Back to top">↑</a>
+</body>
+</html>
